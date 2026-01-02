@@ -1,0 +1,20 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "testcase",
+  "homepage": "https://github.com/snowman-se/.gitignore#readme",
+  "bugs": {
+    "url": "https://github.com/snowman-se/.gitignore/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snowman-se/.gitignore.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
